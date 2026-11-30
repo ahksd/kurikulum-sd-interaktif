@@ -17,14 +17,15 @@ Aplikasi web untuk membantu pengembangan Kurikulum Satuan Pendidikan (KSP) Sekol
 
 Buka alamat GitHub Pages setelah publikasi aktif: `https://ahksd.github.io/kurikulum-sd-interaktif/`.
 
-Untuk menjalankan secara lokal, unduh repository sebagai ZIP, ekstrak seluruh folder, lalu buka `index.html` di browser modern. Jangan memisahkan file `assets/app-source.html.gz` dari foldernya. Browser perlu mendukung `DecompressionStream` (Chrome, Edge, Firefox, dan Safari versi modern).
+Untuk menjalankan secara lokal, unduh repository sebagai ZIP, ekstrak seluruh folder, lalu buka `index.html` di browser modern. Jangan memisahkan file `assets/app-source.html.gz` dari foldernya. Pada paket ZIP yang disertakan, `app-source.html` adalah versi source yang dapat diedit; setelah diubah, buat ulang `assets/app-source.html.gz` agar perubahan tampil pada aplikasi. Browser perlu mendukung `DecompressionStream` (Chrome, Edge, Firefox, dan Safari versi modern).
 
 ## Struktur repository
 
 ```text
 kurikulum-sd-interaktif/
 ├── index.html                 # loader aplikasi
-├── assets/app-source.html.gz # source aplikasi terkompresi
+├── app-source.html             # source HTML yang dapat diedit
+├── assets/app-source.html.gz # source aplikasi terkompresi untuk runtime
 ├── manifest.webmanifest
 ├── sw.js
 ├── .nojekyll
@@ -33,12 +34,10 @@ kurikulum-sd-interaktif/
 
 ## GitHub Pages
 
-Repository sudah dilengkapi workflow otomatis pada `.github/workflows/pages.yml`. Setiap perubahan ke branch `main` akan memicu proses deployment.
-
 1. Buka **Settings → Pages**.
-2. Pada **Build and deployment**, pilih **GitHub Actions** sebagai source jika belum aktif.
-3. Buka tab **Actions** dan periksa workflow **Deploy Kurikulum SD to GitHub Pages**.
-4. Setelah status workflow berhasil, aplikasi dapat diakses melalui `https://ahksd.github.io/kurikulum-sd-interaktif/`.
+2. Pilih **Deploy from a branch**.
+3. Pilih branch `main` dan folder `/ (root)`, lalu klik **Save**.
+4. Periksa status publikasi pada tab **Actions** atau bagian **Pages**.
 
 ## Catatan penggunaan dan batasan
 
@@ -55,3 +54,7 @@ Repository sudah dilengkapi workflow otomatis pada `.github/workflows/pages.yml`
 2. Keputusan Kepala BSKAP Nomor 046/H/KR/2025 tentang Capaian Pembelajaran pada PAUD, Pendidikan Dasar, dan Pendidikan Menengah.
 
 Periksa status keberlakuan dan dokumen resmi terbaru sebelum menggunakan hasil aplikasi sebagai dasar keputusan sekolah.
+
+
+## v2.4 Cloud draft storage
+See `README-v2.4.md` and run `supabase-schema.sql` in Supabase SQL Editor before enabling cloud drafts.
