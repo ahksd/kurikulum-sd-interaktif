@@ -1,0 +1,11 @@
+{
+  "name": "Kurikulum SD",
+  "short_name": "Kurikulum SD",
+  "description": "Workspace pengembangan Kurikulum Satuan Pendidikan Sekolah Dasar.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f4f6f3",
+  "theme_color": "#102b46",
+  "icons": []
+}
