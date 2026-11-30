@@ -33,10 +33,12 @@ kurikulum-sd-interaktif/
 
 ## GitHub Pages
 
+Repository sudah dilengkapi workflow otomatis pada `.github/workflows/pages.yml`. Setiap perubahan ke branch `main` akan memicu proses deployment.
+
 1. Buka **Settings → Pages**.
-2. Pilih **Deploy from a branch**.
-3. Pilih branch `main` dan folder `/ (root)`, lalu klik **Save**.
-4. Periksa status publikasi pada tab **Actions** atau bagian **Pages**.
+2. Pada **Build and deployment**, pilih **GitHub Actions** sebagai source jika belum aktif.
+3. Buka tab **Actions** dan periksa workflow **Deploy Kurikulum SD to GitHub Pages**.
+4. Setelah status workflow berhasil, aplikasi dapat diakses melalui `https://ahksd.github.io/kurikulum-sd-interaktif/`.
 
 ## Catatan penggunaan dan batasan
 
